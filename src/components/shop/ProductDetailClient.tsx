@@ -25,6 +25,9 @@ import { effectivePricePaise, isOnSale, type Product } from '@/lib/data'
 import type { Review } from '@/lib/domain'
 import { useCart } from '@/store/cart'
 import { trackViewContent } from '@/lib/analytics'
+import ReviewScreenshots from '@/components/reviews/ReviewScreenshots'
+import ReviewPanel from '@/components/reviews/ReviewPanel'
+import { reviewShotsForProduct } from '@/lib/review-screenshots'
 
 const tabs = ['Benefits', 'Ingredients', 'Ritual'] as const
 
@@ -65,6 +68,7 @@ export default function ProductDetailClient({
   related: Product[]
   reviews: Review[]
 }) {
+  const shots = reviewShotsForProduct(product.slug)
   const [activeTab, setActiveTab] = useState<string>('Benefits')
   const [activeImage, setActiveImage] = useState(0)
   const [qty, setQty] = useState(1)
@@ -384,6 +388,18 @@ export default function ProductDetailClient({
                 </span>
               </div>
             </div>
+
+            {shots.length > 0 && (
+              <div className="mb-12">
+                <ReviewPanel
+                  eyebrow="Straight from our inbox"
+                  title={<>What customers <span className="italic text-gold-300">message us</span></>}
+                  text={`Unedited messages from customers who use the ${product.name}. Tap any message to read it in full.`}
+                >
+                  <ReviewScreenshots images={shots} subject={product.name} />
+                </ReviewPanel>
+              </div>
+            )}
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
               {reviews.map((review) => (

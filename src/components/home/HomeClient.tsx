@@ -13,7 +13,7 @@ import type { Product } from '@/lib/data'
 // ticker → navbar → hero slides → products → reviews → video showcase →
 // benefits → globally glowing & growing → footer.
 // (About Us and Beauty Brigade moved to their own pages.)
-const ReviewDeck = dynamic(() => import('@/components/home/ReviewDeck'))
+const CustomerMessages = dynamic(() => import('@/components/home/CustomerMessages'))
 const VideoShowcase = dynamic(() => import('@/components/home/VideoShowcase'))
 const BenefitsDeck = dynamic(() => import('@/components/home/BenefitsDeck'))
 const GlobalReach = dynamic(() => import('@/components/home/GlobalReach'))
@@ -33,7 +33,7 @@ export default function HomeClient({ products }: { products: Product[] }) {
             <main id="main-content">
                 <Hero />
                 <BestSellers products={products} />
-                <ReviewDeck />
+                <CustomerMessages />
                 <VideoShowcase />
                 <BenefitsDeck />
                 <GlobalReach />
