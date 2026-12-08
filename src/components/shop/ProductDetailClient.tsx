@@ -225,7 +225,7 @@ export default function ProductDetailClient({
               >
                 <Stars rating={product.rating} />
                 <span className="text-forest-900/40 text-xs tracking-widest uppercase hover:text-forest-900 transition-colors">
-                  {product.rating} ({product.reviewCount} reviews)
+                  {product.reviewCount} reviews
                 </span>
               </a>
 
@@ -384,7 +384,7 @@ export default function ProductDetailClient({
               <div className="flex items-center gap-3">
                 <Stars rating={product.rating} size={18} />
                 <span className="text-forest-900/60 text-sm">
-                  {product.rating} out of 5 · {product.reviewCount} reviews
+                  {product.reviewCount} reviews
                 </span>
               </div>
             </div>
