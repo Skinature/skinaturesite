@@ -99,11 +99,10 @@ export default async function ProductPage({ params }: Props) {
               availability: "https://schema.org/InStock",
               url: `${SITE_URL}/product/${product.slug}`,
             },
-            aggregateRating: {
-              "@type": "AggregateRating",
-              ratingValue: product.rating,
-              reviewCount: product.reviewCount,
-            },
+            // No aggregateRating on purpose (2026-12-08): the review count shown on
+            // the page is the founders' figure for reviews not yet collected on the
+            // site, and Google requires marked-up counts to match reviews visible on
+            // the page. Add it back with the real count once reviews are imported.
             review: reviews.slice(0, 3).map((r) => ({
               "@type": "Review",
               author: { "@type": "Person", name: r.author },
