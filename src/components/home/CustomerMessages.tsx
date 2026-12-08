@@ -16,7 +16,7 @@ export default function CustomerMessages() {
         eyebrow="In Their Words"
         title={
           <>
-            Real people. <span className="italic text-gold-300">Real results.</span>
+            Real people. <span className="italic text-gold-600">Real results.</span>
           </>
         }
         text="Unedited messages our customers send us after using Skinature. Tap any message to read it in full."

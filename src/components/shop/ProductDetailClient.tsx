@@ -393,7 +393,7 @@ export default function ProductDetailClient({
               <div className="mb-12">
                 <ReviewPanel
                   eyebrow="Straight from our inbox"
-                  title={<>What customers <span className="italic text-gold-300">message us</span></>}
+                  title={<>What customers <span className="italic text-gold-600">message us</span></>}
                   text={`Unedited messages from customers who use the ${product.name}. Tap any message to read it in full.`}
                 >
                   <ReviewScreenshots images={shots} subject={product.name} />

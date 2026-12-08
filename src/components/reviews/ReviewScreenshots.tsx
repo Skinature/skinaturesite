@@ -64,7 +64,7 @@ export default function ReviewScreenshots({
             onClick={() => setOpen(i)}
             aria-label={`Open customer message ${i + 1} of ${images.length}`}
             className={cn(
-              'group relative shrink-0 snap-center w-[72vw] max-w-[290px] sm:w-[260px] md:w-[290px] p-2 rounded-[1.75rem] bg-white shadow-[0_22px_50px_-20px_rgba(0,0,0,0.55)] transition-transform duration-500 ease-out hover:rotate-0 hover:-translate-y-2 hover:scale-[1.03] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold-400',
+              'group relative shrink-0 snap-center w-[72vw] max-w-[290px] sm:w-[260px] md:w-[290px] p-2 rounded-[1.75rem] bg-white shadow-[0_22px_45px_-22px_rgba(42,62,44,0.45)] ring-1 ring-forest-900/5 transition-transform duration-500 ease-out hover:rotate-0 hover:-translate-y-2 hover:scale-[1.03] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold-600',
               i % 2 === 0 ? '-rotate-[1.5deg]' : 'rotate-[1.5deg]'
             )}
           >
@@ -92,7 +92,7 @@ export default function ReviewScreenshots({
             type="button"
             onClick={() => scrollRow(-1)}
             aria-label="Previous messages"
-            className="w-12 h-12 rounded-full bg-gold-500 text-forest-950 flex items-center justify-center shadow-lg hover:bg-gold-400 hover:scale-110 active:scale-95 transition"
+            className="w-12 h-12 rounded-full bg-forest-900 text-gold-300 flex items-center justify-center shadow-lg hover:bg-gold-500 hover:text-forest-950 hover:scale-110 active:scale-95 transition"
           >
             <ChevronLeft size={20} aria-hidden="true" />
           </button>
@@ -100,7 +100,7 @@ export default function ReviewScreenshots({
             type="button"
             onClick={() => scrollRow(1)}
             aria-label="More messages"
-            className="w-12 h-12 rounded-full bg-gold-500 text-forest-950 flex items-center justify-center shadow-lg hover:bg-gold-400 hover:scale-110 active:scale-95 transition"
+            className="w-12 h-12 rounded-full bg-forest-900 text-gold-300 flex items-center justify-center shadow-lg hover:bg-gold-500 hover:text-forest-950 hover:scale-110 active:scale-95 transition"
           >
             <ChevronRight size={20} aria-hidden="true" />
           </button>
