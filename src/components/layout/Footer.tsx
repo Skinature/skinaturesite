@@ -87,7 +87,7 @@ export default function Footer() {
       </div>
 
       <div className="max-w-7xl mx-auto px-6 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-white/30 uppercase tracking-wider">
-        <p>&copy; {new Date().getFullYear()} Skinature. All rights reserved.</p>
+        <p>&copy; {Math.max(2027, new Date().getFullYear())} Skinature. All rights reserved.</p>
         <a
           href="https://thefoundrybyte.com"
           target="_blank"
