@@ -88,6 +88,17 @@ export default function Footer() {
 
       <div className="max-w-7xl mx-auto px-6 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-white/30 uppercase tracking-wider">
         <p>&copy; {new Date().getFullYear()} Skinature. All rights reserved.</p>
+        <a
+          href="https://thefoundrybyte.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Designed and developed by The Foundry Byte"
+          className="flex items-center gap-3 hover:text-white transition-colors"
+        >
+          <span>Designed &amp; developed by</span>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/the-foundry-byte.svg" alt="The Foundry Byte" width={104} height={60} loading="lazy" className="h-11 w-auto" />
+        </a>
         <nav aria-label="Legal" className="flex flex-wrap justify-center gap-x-6 gap-y-2">
             <Link href="/privacy-policy" className="hover:text-white transition-colors">Privacy</Link>
             <Link href="/terms" className="hover:text-white transition-colors">Terms</Link>
